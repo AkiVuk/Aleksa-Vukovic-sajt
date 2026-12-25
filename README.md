@@ -33,4 +33,4 @@ Slike koje počinju sa `m-` su snimci sa telefona.
 3. Framework Preset: Other. Build Command i Output Directory ostavi prazno.
 4. Deploy. Domen dodaješ u Settings, pa Domains.
 
-Kad dobiješ pravu adresu, u `<head>` delu fajla `index.html` nađi `TVOJ-DOMEN`, zameni ga na sva tri mesta i obriši redove komentara oko tih oznaka (`<!-- ...` i `KRAJ -->`). Tek tada se slika `og.jpg` (1200 x 630) vidi kad se link deli.
+Adresa sajta je upisana u `<head>` delu fajla `index.html` na tri mesta (canonical, `og:url` i `og:image`). Ako kasnije dodaš svoj domen, zameni `https://aleksa-vukovic-sajt.vercel.app` na sva tri mesta. Slika koja se vidi kad se link deli je `og.jpg` (1200 x 630).
