@@ -21,7 +21,7 @@ Slike koje počinju sa `m-` su snimci sa telefona.
 ## Česte izmene u index.html
 
 - **Telefon:** zameni `+381638720659` (pozivi), `381638720659` (WhatsApp linkovi) i `063 872 0659` (tekst koji se vidi).
-- **Boje:** na vrhu, u `:root`. `--b` je plava, `--y` žuta, `--bg` pozadina.
+- **Boje:** na vrhu, u `:root`. `--b` je plava, `--y` tirkizna, `--bg` pozadina.
 - **Paketi:** traži `id="paketi"`.
 - **Novi projekat:** traži `class="duo"`, kopiraj jedan `<a>...</a>` blok i promeni link, sliku i tekst. Slika je 1264 x 784.
 - **Broj korisnika PricuvajMe:** promeni `600+` u tekstu i `600` u skripti (`Math.round(600*`).
